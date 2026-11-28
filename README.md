@@ -5,13 +5,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.5-ff4f8b?style=for-the-badge" alt="sürüm 0.5">
   <img src="https://img.shields.io/badge/Assembly-x86-ff9f1c?style=for-the-badge" alt="x86 Assembly">
-  <img src="https://img.shields.io/badge/Linux-yok-06d6a0?style=for-the-badge" alt="Linux yok">
   <img src="https://img.shields.io/badge/k%C3%BCt%C3%BCphane-GahLib-c77dff?style=for-the-badge" alt="GahLib">
 </p>
 
 # 🌈 Yey
 
-**Yey**, **GahOS**'un terminali. GahOS, Linux olmadan x86 Assembly ile sıfırdan yazılan mini bir işletim sistemidir; ekran, klavye ve disk için BIOS'u kullanır.
+**Yey**, **GahOS**'un terminali. GahOS, x86 Assembly ile sıfırdan yazılan mini bir işletim sistemidir; ekran, klavye ve disk için BIOS'u kullanır.
 
 ## ⚡ Komutlar
 
